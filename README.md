@@ -223,19 +223,6 @@ Deploy the `frontend` folder to a static hosting platform (for example, Vercel).
 
 Before deploying, replace all demo credentials and secrets, configure production CORS and storage, and test the complete login, publishing and image-upload flows.
 
-## GitHub upload checklist
-
-Before pushing the project:
-
-- [ ] Remove `backend/.env` from the files being committed.
-- [ ] Keep `backend/.env.example` with placeholder values only.
-- [ ] Do not upload `node_modules/` or generated build folders such as `frontend/dist/`.
-- [ ] Keep `package-lock.json` files in the repository for reproducible installs.
-- [ ] Change the demo admin credentials in `backend/seed.js`.
-- [ ] Check that no passwords, API keys, tokens or private URLs are present in the code or commit history.
-- [ ] Add screenshots of the public blog and admin dashboard if available.
-
-If a secret has already been pushed to a public repository, deleting the file in a later commit is not enough: rotate/revoke that secret and remove it from Git history where appropriate.
 
 ## License
 
